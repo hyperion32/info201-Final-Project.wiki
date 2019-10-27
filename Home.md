@@ -1,4 +1,4 @@
-Welcome to the info201-Final-Project wiki!
+# Welcome to the info201-Final-Project wiki!
 
 Our proposal is going to go here!
 
