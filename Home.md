@@ -53,7 +53,7 @@ The visualizations we intend to use will enhance the user's experience when navi
 ![First info viz picture](pic1.jpg)
 A scatterplot where you can choose the variables on the axes. The X axis only contains continuous sleep-related variables (eg hours of sleep), the Y axis contains other variables (eg weight, hrs of physical activity, food). Prints r value. (*Source*: The Why Axis)
 
-![First info viz picture](pic2.png)
+![Second info viz picture](pic2.png)
 A slider containing sleep quality. For each sleep quality selected, show mean and median for each other variable. (*Source*: Qualtrics )
 
 # 5.0 Team Communication
