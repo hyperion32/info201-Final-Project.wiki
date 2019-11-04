@@ -20,13 +20,13 @@ If labor laws were tightened to encourage shorter hours, many companies would su
 
 
 ### What is the problem?
-Personally, I do not get enough sleep. Many people have the same issue. Not receiving an adequate amount of sleep adversely affects health and general wellbeing in both the short term and the long term. The fact that many people have reduced quality of life because of their sleeping habits is a problem. We aim to identify factors that lead to good sleep duration and quality.
+Personally, I do not get enough sleep. Many people have the same issue. Not receiving an adequate amount of sleep adversely affects health and general well-being in both the short term and the long term. The fact that many people have reduced quality of life because of their sleeping habits is a problem. We aim to identify factors that lead to good sleep duration and quality.
 
 ### Why does it matter?
-It is a scientifically proven fact that humans need an adequate amount of sleep to maintain a healthy lifestyle.  As said by the National Heart, Lung, and Blood Institute, “sleep plays a vital role in good health and well-being throughout your life. Getting enough quality sleep at the right times can help protect your mental health, physical health, quality of life, and safety.” Sleep is a pivotal aspect of maintaining a healthy lifestyle both now and in the future.
+It is a scientifically proven fact that humans need an adequate amount of sleep to maintain a healthy lifestyle.  As said by the National Heart, Lung, and Blood Institute, “sleep plays a vital role in good health and well-being throughout your life" [1]. Getting enough quality sleep at the right times can help protect your mental health, physical health, quality of life, and safety.” Sleep is a pivotal aspect of maintaining a healthy lifestyle both now and in the future.
 
 ### How will it be addressed?
-Based on the datasets that we are using, we will figure out factors that affect sleep quality and length. The two factors that might affect sleep quality that we are primarily looking at are physical activity and time that people go to sleep. By visualizing these factors, we hope that people viewing our final project can make better decisions about things that they do that might affect their quality of sleep that they might not have known about.
+Based on the data sets that we are using, we will figure out factors that affect sleep quality and length. The two factors that might affect sleep quality that we are primarily looking at are physical activity and time that people go to sleep. By visualizing these factors, we hope that people viewing our final project can make better decisions about things that they do that might affect their quality of sleep that they might not have known about.
 
 # 2.0 Research Questions
 - What variables affect sleep quality and duration the most?
@@ -37,7 +37,7 @@ https://sleepdata.org/data/requests/hchs/start
 “Fitness Data Trends”
 1046 attribtues, 16000 observations
 Description:
-This data set contains detailed health information on 16000 subjects. This includes extremely detailed information on the subjects’ sleep. This is a very high quality dataset.
+This data set contains detailed health information on 16000 subjects. This includes extremely detailed information on the subjects’ sleep. This is a very high quality data set.
 https://www.kaggle.com/danagerous/sleep-data
 “Sleep Data”
 8 attributes, 1775 observations
@@ -51,10 +51,10 @@ The visualizations we intend to use will enhance the user's experience when navi
 
 
 ![First info viz picture](pic1.jpg)
-A scatterplot where you can choose the variables on the axes. The X axis only contains continuous sleep-related variables (eg hours of sleep), the Y axis contains other variables (eg weight, hrs of physical activity, food). Prints r value. (*Source*: The Why Axis)
+A scatterplot where you can choose the variables on the axes. The X axis only contains continuous sleep-related variables (eg hours of sleep), the Y axis contains other variables (eg weight, hrs of physical activity, food). Prints r value. (*Source*: The Why Axis) [2]
 
 ![Second info viz picture](pic2.png)
-A slider containing sleep quality. For each sleep quality selected, show mean and median for each other variable. (*Source*: Qualtrics )
+A slider containing sleep quality. For each sleep quality selected, show mean and median for each other variable. (*Source*: Qualtrics) [3]
 
 # 5.0 Team Communication
 
@@ -81,7 +81,9 @@ In terms of analyzing our data, is there any one area that we could have focused
 
 
 # 7.0 References
-[1] Berkowitz, B. The Washington Post. Retrieved from http://www.washingtonpost.com/wp-srv/special/health/healthy-life-expectancy/
+[1] National Heart, Lung, and Blood Institute. Retrieved https://www.nhlbi.nih.gov/health-topics/sleep-deprivation-and-deficiency
 
-[2] Qualtrics Support. Retrieved from https://www.qualtrics.com/support/survey-platform/survey-module/editing-questions/question-types-guide/standard-content/slider/
+[2] Berkowitz, B. The Washington Post. Retrieved from http://www.washingtonpost.com/wp-srv/special/health/healthy-life-expectancy/
+
+[3] Qualtrics Support. Retrieved from https://www.qualtrics.com/support/survey-platform/survey-module/editing-questions/question-types-guide/standard-content/slider/
 
