@@ -56,34 +56,22 @@ A scatterplot where you can choose the variables on the axes. The X axis only co
 ![Second info viz picture](https://www.qualtrics.com/support/wp-content/uploads/2017/10/slider1.png)
 A slider containing sleep quality. For each sleep quality selected, show mean and median for each other variable. (*Source*: Qualtrics) [3]
 
-# 5.0 Team Communication
-
-Mode of Communication
-- Facebook Messenger
-
-Weekly Meetup Time
-- Weekday evenings after 5:30pm
-
-Individual Goals
-- Greyson: Learn how to create intuitive and beautiful info visualizations.
-- John: Learn how to transform data into real life solutions using R.
-- Tianhao: Learn how to become a well-rounded R coder.
-
-Team Flow and Dynamics
-- We commit to producing work that is above expectations, no matter the circumstance. Each team member plays a role in making this commitment stand true.
+# 5.0 Technical Description of Shiny Application
 
 
 
 
-# 6.0 Questions for Teaching Team
-In terms of analyzing our data, is there any one area that we could have focused on more to create stronger visualizations?
+# 6.0 Conclusion
 
 
 
 # 7.0 References
-[1] National Heart, Lung, and Blood Institute. Retrieved https://www.nhlbi.nih.gov/health-topics/sleep-deprivation-and-deficiency
 
-[2] Berkowitz, B. The Washington Post. Retrieved from http://www.washingtonpost.com/wp-srv/special/health/healthy-life-expectancy/
 
-[3] Qualtrics Support. Retrieved from https://www.qualtrics.com/support/survey-platform/survey-module/editing-questions/question-types-guide/standard-content/slider/
+# Appendix 1: Data Dictionary
+
+# Appendix 2: Reflections
+
+# Appendix 3: Use of Envisioning Cards
+
 
