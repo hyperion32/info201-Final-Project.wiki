@@ -32,12 +32,11 @@ Based on the data sets that we are using, we will figure out factors that affect
 - What variables affect sleep quality and duration the most?
 - How do socioeconomic factors affect sleep quality and duration?
 
-# 3.0 Possible Data Sets
+# 3.0 Data Sets
 https://sleepdata.org/data/requests/hchs/start
-“Fitness Data Trends”
 1046 attributes, 16000 observations
 Description:
-We ended up resorting to one dataset that we found to be the most relatable to our research questions that we wanted to answer. The data was created by the National Sleep Research Resource. The data was created to analyze the factors of sleep in US Hispanic populations. We accessed the data through the NSRR website, after submitting a proposal of why we needed the data, what we would be using the data for, and who the data would be available to -- and then was approved. Our data set has over 1,500 variables of which we selected specific variables to be included in our analysis. The data set is sampled from the US Hispanic population, which is a small percentage of the population in the United States. This may cause some bias in the data, but nothing material enough to invalidate our research. We kept in mind who the indirect stakeholders would be in our analysis, as well as what values may come into play. Hispanic culture has different values than what our team is familiar with, and we wanted to ensure that we recognize these values.
+We ended up resorting to one dataset that we found to be the most relatable to our research questions that we wanted to answer. The data was created by the National Sleep Research Resource. The data was created to analyze the factors of sleep in US Hispanic populations. We accessed the data through the NSRR website, after submitting a proposal of why we needed the data, what we would be using the data for, and who the data would be available to -- and then was approved. Our data set has over 1000 variables of which we selected specific variables to be included in our analysis. This dataset was initially created out of health surveys given to hispanic/latino communities in order to gain a better understanding of health risks specific to these communities. We kept in mind who the indirect stakeholders would be in our analysis, as well as what values may come into play. Because these surveys were performed on such a specific community, we tried to recognize these values as we formed our research question.
 
 
 # 4.0 Info Visualizations
