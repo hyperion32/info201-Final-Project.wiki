@@ -57,21 +57,29 @@ A scatterplot where you can choose the variables on the axes. The X axis only co
 A slider containing sleep quality. For each sleep quality selected, show mean and median for each other variable. (*Source*: Qualtrics) [3]
 
 # 5.0 Technical Description of Shiny Application
-
-
-
+We loaded our data from several .csv files, which are located in /data. We are currently using dplyr and shiny, and we eventually plan on using ggplot2. Our analysis programs are located in /source. The question our project seeks to answer is "How does daytime physical activity affect sleep quality and duration?"
 
 # 6.0 Conclusion
-
-
+Our initial question was "What factors affect sleep quality and duration?" This question was too broad in scope. One of the datasets that we are using has hundreds of variables, many of which describe highly specific health situations and are not broadly applicable to most people. Due to time constraints, we had a lot of difficulty finding suitable variables to answer this initial question well. As we find relevant variables in the coming weeks, we plan on expanding the scope of our research question.
 
 # 7.0 References
+Sleep Data:
+Dean DA 2nd, Goldberger AL, Mueller R, Kim M, Rueschman M, Mobley D, Sahoo SS, Jayapandian CP, Cui L, Morrical MG, Surovec S, Zhang GQ, Redline S. Scaling Up Scientific Discovery in Sleep Medicine: The National Sleep Research Resource. Sleep. 2016 May 1;39(5):1151-64. doi: 10.5665/sleep.5774. Review. PubMed PMID: 27070134; PubMed Central PMCID: PMC4835314.
+Zhang GQ, Cui L, Mueller R, Tao S, Kim M, Rueschman M, Mariani S, Mobley D, Redline S. The National Sleep Research Resource: towards a sleep data commons. J Am Med Inform Assoc. 2018 May 31. doi: 10.1093/jamia/ocy064. [Epub ahead of print] PubMed PMID: 29860441.
 
+Redline S, Sotres-Alvarez D, Loredo J, Hall M, Patel SR, Ramos A, Shah N, Ries A, Arens R, Barnhart J, Youngblood M, Zee P, Daviglus ML. Sleep-disordered breathing in Hispanic/Latino individuals of diverse backgrounds. The Hispanic Community Health Study/Study of Latinos. Am J Respir Crit Care Med. 2014 Feb 1;189(3):335-44. doi: 10.1164/rccm.201309-1735OC. PubMed PMID: 24392863; PubMed Central PMCID: PMC3977733.
+
+Patel SR, Weng J, Rueschman M, Dudley KA, Loredo JS, Mossavar-Rahmani Y, Ramirez M, Ramos AR, Reid K, Seiger AN, Sotres-Alvarez D, Zee PC, Wang R. Reproducibility of a Standardized Actigraphy Scoring Algorithm for Sleep in a US Hispanic/Latino Population. Sleep. 2015 Sep 1;38(9):1497-503. doi: 10.5665/sleep.4998. PubMed PMID: 25845697; PubMed Central PMCID: PMC4531418.
 
 # Appendix 1: Data Dictionary
+[Descriptions of variables used.](https://github.com/hyperion32/info201-Final-Project/blob/master/data/hchs/datasets/hchs-data-dictionary-0.5.0-variables.csv)
 
 # Appendix 2: Reflections
 
-# Appendix 3: Use of Envisioning Cards
+John: So far the project has been difficult to split up evenly between 3 people. Both Tianhao and Greyson have been very good teammates so far. I would say that my r skill is pretty poor and that I need to learn more about working collaboratively on github. Hopefully my skills with shiny will have improved by the time the next deliverable is due. I do not know what the rubric means by "positioning my development as a coder, thinker, innovator," so it is impossible to say how much working on this project has done on that front. In the future, I'll try to take a larger percentage of work in this project, because I feel like I didn't do quite as much as my other two teammates for P2.
 
+
+
+# Appendix 3: Use of Envisioning Cards
+We did not use envisioning cards.
 
