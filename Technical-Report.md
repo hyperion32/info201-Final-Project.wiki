@@ -78,5 +78,5 @@ Greyson: So far I’ve really enjoyed this project. Although, it did take us a w
 
 
 # Appendix 3: Use of Envisioning Cards
-We did not use envisioning cards.
+We used Envisioning Cards to help us define our goals of the project. Specifically, we used the Value Tensions card to reflect on the questions that we wanted to answer and the data that we wanted to analyze. This card involves the process of analyzing what values specific populations may be more responsive to. Other than this card, we used the Changing Hands and Indirect Stakeholder cards.
 
