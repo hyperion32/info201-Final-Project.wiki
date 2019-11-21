@@ -37,8 +37,7 @@ https://sleepdata.org/data/requests/hchs/start
 “Fitness Data Trends”
 1046 attributes, 16000 observations
 Description:
-This data set contains detailed health information on 16000 subjects. This includes extremely detailed information on the subjects’ sleep. This is a very high quality data set.
-https://www.kaggle.com/danagerous/sleep-data
+We ended up resorting to one dataset that we found to be the most relatable to our research questions that we wanted to answer. The data was created by the National Sleep Research Resource. The data was created to analyze the factors of sleep in US Hispanic populations. We accessed the data through the NSRR website, after submitting a proposal of why we needed the data, what we would be using the data for, and who the data would be available to -- and then was approved. Our data set has over 1,500 variables of which we selected specific variables to be included in our analysis. The data set is sampled from the US Hispanic population, which is a small percentage of the population in the United States. This may cause some bias in the data, but nothing material enough to invalidate our research. We kept in mind who the indirect stakeholders would be in our analysis, as well as what values may come into play. Hispanic culture has different values than what our team is familiar with, and we wanted to ensure that we recognize these values.
 
 
 # 4.0 Info Visualizations
