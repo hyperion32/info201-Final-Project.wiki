@@ -39,11 +39,6 @@ https://sleepdata.org/data/requests/hchs/start
 Description:
 This data set contains detailed health information on 16000 subjects. This includes extremely detailed information on the subjects’ sleep. This is a very high quality data set.
 https://www.kaggle.com/danagerous/sleep-data
-“Sleep Data”
-8 attributes, 1775 observations
-Description:
-Contains information from Sleep Cycle iOS app. Contains detailed information on users’ sleep, as well as a basic “hours of activity” column. This data set has a low usability rating, but a large number of observations.
-
 
 
 # 4.0 Info Visualizations
