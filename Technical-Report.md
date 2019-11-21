@@ -26,7 +26,7 @@ Personally, I do not get enough sleep. Many people have the same issue. Not rece
 It is a scientifically proven fact that humans need an adequate amount of sleep to maintain a healthy lifestyle.  As said by the National Heart, Lung, and Blood Institute, “sleep plays a vital role in good health and well-being throughout your life" [1]. Getting enough quality sleep at the right times can help protect your mental health, physical health, quality of life, and safety.” Sleep is a pivotal aspect of maintaining a healthy lifestyle both now and in the future.
 
 ### How will it be addressed?
-Based on the data sets that we are using, we will figure out factors that affect sleep quality and length. The two factors that might affect sleep quality that we are primarily looking at are physical activity and time that people go to sleep. By visualizing these factors, we hope that people viewing our final project can make better decisions about things that they do that might affect their quality of sleep that they might not have known about.
+Based on the data sets that we are using, we will figure out factors that affect sleep quality and length. The two factors that might affect sleep quality that we are primarily looking at are physical activity and time that people go to sleep. By visualizing these factors in the form of interactive scatterplots, we hope that people viewing our final project can make better decisions about things that they do that might affect their quality of sleep that they might not have known about. 
 
 # 2.0 Research Questions
 - What variables affect sleep quality and duration the most?
@@ -46,7 +46,7 @@ The two visualizations that we have implemented so far are very simple, and are 
 We loaded our data from several .csv files, which are located in /data. We are currently using dplyr and shiny, and we eventually plan on using ggplot2. Our analysis programs are located in /source. The question our project seeks to answer is "How does daytime physical activity affect sleep quality and duration?"
 
 # 6.0 Conclusion
-Our initial question was "What factors affect sleep quality and duration?" This question was too broad in scope. One of the datasets that we are using has hundreds of variables, many of which describe highly specific health situations and are not broadly applicable to most people. Due to time constraints, we had a lot of difficulty finding suitable variables to answer this initial question well. As we find relevant variables in the coming weeks, we plan on expanding the scope of our research question.
+Our initial question was "What factors affect sleep quality and duration?" This question was too broad in scope. The dataset that we are using has over a thousand variables, many of which describe highly specific health situations and are not broadly applicable to most people. Due to time constraints, we had a lot of difficulty finding suitable variables to answer this initial question well. As we find relevant variables in the coming weeks, we plan on expanding the scope of our research question.
 
 # 7.0 References
 Sleep Data:
