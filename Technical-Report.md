@@ -40,14 +40,7 @@ We ended up resorting to one dataset that we found to be the most relatable to o
 
 
 # 4.0 Info Visualizations
-The visualizations we intend to use will enhance the user's experience when navigating our final site. Our visualizations intend to provide an interactive experience, customizable to what type of information the user wants to see.
-
-
-![First info viz picture](http://thewhyaxis.info/content/45-life-expectancy/expectancy-in1.jpg)
-A scatterplot where you can choose the variables on the axes. The X axis only contains continuous sleep-related variables (eg hours of sleep), the Y axis contains other variables (eg weight, hrs of physical activity, food). Prints r value. (*Source*: The Why Axis) [2]
-
-![Second info viz picture](https://www.qualtrics.com/support/wp-content/uploads/2017/10/slider1.png)
-A slider containing sleep quality. For each sleep quality selected, show mean and median for each other variable. (*Source*: Qualtrics) [3]
+The two visualizations that we have implemented so far are very simple, and are very much a work in progress. The first one is a histogram of average time slept per day. The second is a scatterplot which users can choose the x and y axes. The scatterplot mainly compares sleep efficiency and physical activity.
 
 # 5.0 Technical Description of Shiny Application
 We loaded our data from several .csv files, which are located in /data. We are currently using dplyr and shiny, and we eventually plan on using ggplot2. Our analysis programs are located in /source. The question our project seeks to answer is "How does daytime physical activity affect sleep quality and duration?"
