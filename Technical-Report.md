@@ -30,7 +30,7 @@ Based on the data sets that we are using, we will figure out factors that affect
 
 # 2.0 Research Questions
 - What variables affect sleep quality and duration the most?
-- What types of physical activity during the day leads to the best quality of sleep?
+- How do socioeconomic factors affect sleep quality and duration?
 
 # 3.0 Possible Data Sets
 https://sleepdata.org/data/requests/hchs/start
