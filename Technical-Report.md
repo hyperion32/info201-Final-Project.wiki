@@ -73,6 +73,8 @@ Patel SR, Weng J, Rueschman M, Dudley KA, Loredo JS, Mossavar-Rahmani Y, Ramirez
 
 John: So far the project has been difficult to split up evenly between 3 people. Both Tianhao and Greyson have been very good teammates so far. I would say that my r skill is pretty poor and that I need to learn more about working collaboratively on github. Hopefully my skills with shiny will have improved by the time the next deliverable is due. I do not know what the rubric means by "positioning my development as a coder, thinker, innovator," so it is impossible to say how much working on this project has done on that front. In the future, I'll try to take a larger percentage of work in this project, because I feel like I didn't do quite as much as my other two teammates for P2.
 
+Greyson: So far I’ve really enjoyed this project. Although, it did take us a while to figure out what problem we wanted to investigate. Once we figured out what problem we wanted to tackle, it was easy for us to continue on with the project. We were able to gain access to a very high quality data set that took the place of other data sets that we had access to. I found it frustrating trying to get the shiny application to work properly. I feel like there was a lot more background to shiny that would’ve been helpful to have been taught during class. In the future, I will be sure to plan the outline of the project better. I feel as if my team has worked very well together, but we have overcome the large blockers we’ve experienced. The collaboration aspect of this project, diving into shiny and R, and project management of this project has allowed me to grow as an individual. I look forward to the final project fair!
+
 
 
 # Appendix 3: Use of Envisioning Cards
