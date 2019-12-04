@@ -60,7 +60,10 @@ Redline S, Sotres-Alvarez D, Loredo J, Hall M, Patel SR, Ramos A, Shah N, Ries A
 Patel SR, Weng J, Rueschman M, Dudley KA, Loredo JS, Mossavar-Rahmani Y, Ramirez M, Ramos AR, Reid K, Seiger AN, Sotres-Alvarez D, Zee PC, Wang R. Reproducibility of a Standardized Actigraphy Scoring Algorithm for Sleep in a US Hispanic/Latino Population. Sleep. 2015 Sep 1;38(9):1497-503. doi: 10.5665/sleep.4998. PubMed PMID: 25845697; PubMed Central PMCID: PMC4531418.
 
 # Appendix 1: Data Dictionary
-[Descriptions of variables used.](https://github.com/hyperion32/info201-Final-Project/blob/master/data/hchs/datasets/hchs-data-dictionary-0.5.0-variables.csv)
+
+[Link to all variables from the data set](https://github.com/hyperion32/info201-Final-Project/blob/master/data/hchs/datasets/hchs-data-dictionary-0.5.0-variables.csv)
+
+Our data set had over 1,000 variables. We chose to only use a select few for our analysis of physical activity and overall health affecting sleep. Here is a list of the variables that we chose to use in our project:
 
 # Appendix 2: Reflections
 
