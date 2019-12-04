@@ -30,7 +30,7 @@ Based on the data sets that we are using, we will figure out factors that affect
 
 # 2.0 Research Questions
 - What variables affect sleep quality and duration the most?
-- How do socioeconomic factors affect sleep quality and duration?
+- How does overall health affect sleep duration?
 
 # 3.0 Data Sets
 https://sleepdata.org/datasets/hchs
@@ -42,13 +42,13 @@ We ended up resorting to one data set that we found to be the most relatable to 
 
 
 # 4.0 Info Visualizations
-The two visualizations that we have implemented so far are very simple, and are very much a work in progress. The first one is a histogram of average time slept per day. The second is a scatterplot which users can choose the x and y axes. The scatterplot mainly compares sleep efficiency and physical activity.
+We have implemented two visualizations. The first visualization we implemented was a scatterplot with interactive axes. One axis has variables that are related to sleep quality, the other axis has variables that are related to physical activity. The second visualization we implemented is a histogram that shows average sleep duration. The set used in the histogram is affected by sliders that contain BMI and age, two factors that we determined to be general indicators of overall health.
 
 # 5.0 Technical Description of Shiny Application
-We loaded our data from several .csv files, which are located in /data. We are currently using dplyr and shiny, and we eventually plan on using ggplot2. Our analysis programs are located in /source. The question our project seeks to answer is "How does daytime physical activity affect sleep quality and duration?"
+We loaded our data from several .csv files, which are located in /data. We used ggplot, dplyr, and shiny. Our analysis programs are located in /source. The questions our project seeks to answer is "How does daytime physical activity affect sleep quality and duration?" and "How does general health affect sleep duration?."
 
 # 6.0 Conclusion
-Our initial question was "What factors affect sleep quality and duration?" This question was too broad in scope. The data set that we are using has over a thousand variables, many of which describe highly specific health situations and are not broadly applicable to most people. Due to time constraints, we had a lot of difficulty finding suitable variables to answer this initial question well. As we find relevant variables in the coming weeks, we plan on expanding the scope of our research question.
+Our initial question was "What factors affect sleep quality and duration?" This question was too broad in scope. The data set that we are using has over a thousand variables, many of which describe highly specific health situations and are not broadly applicable to most people. We narrowed these factors down to "general health" and "physical activity." What we gathered from our data visualizations is that physical activity slightly improves sleep quality and duration on average and that general indicators of overall health, specifically BMI and age, generally don't affect sleep duration very much.
 
 # 7.0 References
 Sleep Data:
