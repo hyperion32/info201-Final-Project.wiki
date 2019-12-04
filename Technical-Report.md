@@ -38,14 +38,15 @@ https://sleepdata.org/datasets/hchs
 1046 attributes, 16000 observations
 
 Description:
-We ended up resorting to one data set that we found to be the most relatable to our research questions that we wanted to answer. We accessed this data from the National Sleep Research Resource, though the data was collected and sponsored by 7 different health organizations. The National Heart, Lung, and Blood Institute was the only sponsor explicitly specified. Our data set has over 1000 variables, however we only plan on using a fraction of these. This data set was initially created out of health surveys given to hispanic/latino communities in order to gain a better understanding of health risks specific to these communities. We kept in mind who the indirect stakeholders would be in our analysis, as well as what values may come into play. Because these surveys were performed on such a specific community, we tried to recognize these values as we formed our research question.
+We ended up resorting to one data set that we found to be the most similar to our research questions that we wanted to answer. We accessed this data from the National Sleep Research Resource, though the data was collected and sponsored by 7 different health organizations. The National Heart, Lung, and Blood Institute was the only sponsor explicitly specified. Our data set has over 1000 variables, however we only plan on using a fraction of these. This data set was initially created out of health surveys given to Hispanic/Latino communities in order to gain a better understanding of health risks specific to these communities. We kept in mind who the indirect stakeholders would be in our analysis, as well as what values may come into play. Because these surveys were performed on such a specific community, we tried to recognize these values as we formed our research question.
 
 
 # 4.0 Info Visualizations
 We have implemented two visualizations. The first visualization we implemented was a scatterplot with interactive axes. One axis has variables that are related to sleep quality, the other axis has variables that are related to physical activity. The second visualization we implemented is a histogram that shows average sleep duration. The set used in the histogram is affected by sliders that contain BMI and age, two factors that we determined to be general indicators of overall health.
 
 # 5.0 Technical Description of Shiny Application
-We loaded our data from several .csv files, which are located in /data. We used ggplot, dplyr, and shiny. Our analysis programs are located in /source. The questions our project seeks to answer is "How does daytime physical activity affect sleep quality and duration?" and "How does general health affect sleep duration?."
+We loaded our data from several .csv files, which are located in /data. We used ggplot, dplyr, and shiny. Our analysis programs are located in / source. The questions our project seeks to answer is 1. How does physical activity affect sleep?
+and 2. How does overall health (BMI and age) affect sleep?
 
 # 6.0 Conclusion
 Our initial question was "What factors affect sleep quality and duration?" This question was too broad in scope. The data set that we are using has over a thousand variables, many of which describe highly specific health situations and are not broadly applicable to most people. We narrowed these factors down to "general health" and "physical activity." What we gathered from our data visualizations is that physical activity slightly improves sleep quality and duration on average and that general indicators of overall health, specifically BMI and age, generally don't affect sleep duration very much.
@@ -65,14 +66,16 @@ Patel SR, Weng J, Rueschman M, Dudley KA, Loredo JS, Mossavar-Rahmani Y, Ramirez
 
 Our data set had over 1,000 variables. We chose to only use a select few for our analysis of physical activity and overall health affecting sleep. Here is a list of the variables that we chose to use in our project:
 
-PID
-GPAQ_LEVEL 
-GPAQ_MV_WEEK
-GPAQ_TOTAL
-GPAQ_WORK
-SAWA101
-SAWA107
-SAWA50
+| Variable Name | Description | Data Type | Measurement Type |
+|---------------|-------------|-----------|------------------|
+PID             |Subject in the study ID| integer| nominal|
+GPAQ_LEVEL      |Level of physical activity (low, med, high)| character| ordinal|
+GPAQ_MV_WEEK    |Total physical activity (min/week)| integer| ratio|
+GPAQ_TOTAL      |Total physical activity (min/day)| integer| ratio|
+GPAQ_WORK       |Work related physical activity (min/day)| integer| ratio|
+SAWA101         |Average sleep time in main sleep over weekdays| double| ratio|
+SAWA107         |Average sleep efficiency in main sleep over weekdays| double| ratio|
+SAWA50          |Average in-bed duration from main sleep period over all days| double| ratio|
 
 # Appendix 2: Reflections
 
@@ -81,6 +84,8 @@ John: So far the project has been difficult to split up evenly between 3 people.
 Greyson: So far I’ve really enjoyed this project. Although, it did take us a while to figure out what problem we wanted to investigate. Once we figured out what problem we wanted to tackle, it was easy for us to continue on with the project. We were able to gain access to a very high quality data set that took the place of other data sets that we had access to. I found it frustrating trying to get the shiny application to work properly. I feel like there was a lot more background to shiny that would’ve been helpful to have been taught during class. In the future, I will be sure to plan the outline of the project better. I feel as if my team has worked very well together, but we have overcome the large blockers we’ve experienced. The collaboration aspect of this project, diving into shiny and R, and project management of this project has allowed me to grow as an individual. I look forward to the final project fair!
 
 Harry: The project has been helping me to become a better coder and a team member. In this part of the project, I have contributed to the visualization for our shiny application. In the beginning, I was struggling to figure out how can I implement the knowledge that I learned from the book and the lecture to this specific topic. A lot of the sources that I have looked into was not directly helping me to write the code for creating an interactive visualization. However, I have worked on bringing different pieces of information to structure for our specific needs. Besides coding skills, I have tried to contribute to this team project when we are working together. Since I am not the best coder in the team and I was a little behind, the rest of the team members really supported me to perform at my best. 
+
+Project Fair Update: The project fair was very successful. Our team showcased our project to all other students in INFO 201. Multiple TA's as well as the professor, David Hendry, congratulated us on the outstanding work that we did in this project.
 
 # Appendix 3: Use of Envisioning Cards
 We used Envisioning Cards to help us define our goals of the project. Specifically, we used the Value Tensions card to reflect on the questions that we wanted to answer and the data that we wanted to analyze. This card involves the process of analyzing what values specific populations may be more responsive to. Other than this card, we used the Changing Hands and Indirect Stakeholder cards.
