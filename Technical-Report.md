@@ -65,6 +65,15 @@ Patel SR, Weng J, Rueschman M, Dudley KA, Loredo JS, Mossavar-Rahmani Y, Ramirez
 
 Our data set had over 1,000 variables. We chose to only use a select few for our analysis of physical activity and overall health affecting sleep. Here is a list of the variables that we chose to use in our project:
 
+PID
+GPAQ_LEVEL 
+GPAQ_MV_WEEK
+GPAQ_TOTAL
+GPAQ_WORK
+SAWA101
+SAWA107
+SAWA50
+
 # Appendix 2: Reflections
 
 John: So far the project has been difficult to split up evenly between 3 people. Both Tianhao and Greyson have been very good teammates so far. I would say that my r skill is pretty poor and that I need to learn more about working collaboratively on github. Hopefully my skills with shiny will have improved by the time the next deliverable is due. I do not know what the rubric means by "positioning my development as a coder, thinker, innovator," so it is impossible to say how much working on this project has done on that front. In the future, I'll try to take a larger percentage of work in this project, because I feel like I didn't do quite as much as my other two teammates for P2.
