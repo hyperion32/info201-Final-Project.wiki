@@ -29,8 +29,8 @@ It is a scientifically proven fact that humans need an adequate amount of sleep 
 Based on the data sets that we are using, we will figure out factors that affect sleep quality and length. The two factors that might affect sleep quality that we are primarily looking at are physical activity and time that people go to sleep. By visualizing these factors in the form of interactive scatter plots, we hope that people viewing our final project can make better decisions about things that they do that might affect their quality of sleep that they might not have known about. 
 
 # 2.0 Research Questions
-- What variables affect sleep quality and duration the most?
-- How does overall health affect sleep duration?
+1. How does physical activity affect sleep?
+2. How does overall health (BMI and age) affect sleep?
 
 # 3.0 Data Sets
 https://sleepdata.org/datasets/hchs
